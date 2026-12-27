@@ -1,0 +1,22 @@
+GameProject {
+ ID "ACE_RepackDrumFix"
+ GUID "6BD4A17D51B2F86C"
+ TITLE "ACE Magazine Repack Fix"
+ Dependencies {
+  "58D0FB3206B6F859" "611CB1D409001EB0"
+ }
+ Configurations {
+  GameProjectConfig PC {
+  }
+  GameProjectConfig XBOX_ONE {
+  }
+  GameProjectConfig XBOX_SERIES {
+  }
+  GameProjectConfig PS4 {
+  }
+  GameProjectConfig PS5 {
+  }
+  GameProjectConfig HEADLESS {
+  }
+ }
+}
