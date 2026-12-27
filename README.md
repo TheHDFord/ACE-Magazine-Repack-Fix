@@ -12,5 +12,8 @@ ACE Magazine Repack 1.4.3 works out what stays in the first magazine as `(from +
 | 100-round drum (100) onto a 20-round magazine (10) | 10 + 20, 80 rounds lost | 90 + 20 |
 | 100-round drum (50) onto a 20-round magazine (0) | 10 + 20, 20 rounds lost | 30 + 20 |
 
+## Do you need it?
+The base game repacks magazines itself since version 1.6, round by round and without this problem. The ACE team has therefore removed the old repacking from their development version ([pull request #532](https://github.com/acemod/ACE-Anvil/pull/532)). This fix is only for servers that run the workshop release 1.4.3 and want its instant repacking.
+
 ## Licence
 [Arma Public License (APL)](https://www.bohemia.net/community/licenses/arma-public-license)
